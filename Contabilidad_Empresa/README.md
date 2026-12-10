@@ -44,17 +44,6 @@ Completar con los resultados reales obtenidos al ejecutar el pipeline:
 
 El proyecto sigue un flujo de procesamiento ETL (Extract, Transform, Load).
 
-```mermaid
-flowchart TD
-    A["Resúmenes bancarios PDF"] --> B["Extracción de movimientos"]
-    B --> C["Limpieza y transformación"]
-    C --> D["Validación de datos"]
-    D --> E["Carga en PostgreSQL"]
-    E --> F["Consultas SQL y análisis exploratorio"]
-    F --> G["Dashboard interactivo con Streamlit"]
-    G --> H["Indicadores y visualizaciones financieras"]
-```
-
 ### Etapas del proceso
 
 **1. Extracción**
@@ -192,11 +181,15 @@ automatizacion-analisis-resumenes-bancarios/
 | `requirements.txt` | Dependencias necesarias para ejecutar el proyecto. |
 
 
-## Vista previa del dashboard
+## 7. Dahboard interactivo
 
-![img](img/dashboard.gif)
+Vista previa del dashboard
 
-## 7. Limitaciones y próximos pasos
+<p align="center">
+  <img src="img/dashboard.gif" alt="Dashboard interactivo" width="600">
+</p>
+
+## 8. Limitaciones y próximos pasos
 
 El proyecto constituye una solución de procesamiento y análisis de movimientos bancarios, pero presenta oportunidades de mejora y ampliación.
 
