@@ -191,6 +191,11 @@ automatizacion-analisis-resumenes-bancarios/
 | `schema.sql` | Definición de la estructura de la base de datos. |
 | `requirements.txt` | Dependencias necesarias para ejecutar el proyecto. |
 
+
+## Vista previa del dashboard
+
+![img](img/dashboard.gif)
+
 ## 7. Limitaciones y próximos pasos
 
 El proyecto constituye una solución de procesamiento y análisis de movimientos bancarios, pero presenta oportunidades de mejora y ampliación.
