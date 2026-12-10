@@ -1,5 +1,5 @@
 from src.pipeline_movBancarios import pipeline_movBancarios
-from src.pipeline_facturas import pipeline_facturas
+
 
 
 def main():
@@ -8,7 +8,7 @@ def main():
 
     pipeline_movBancarios()
 
-    pipeline_facturas()
+   
 
     print("FIN PIPELINE CONTABILIDAD")
 

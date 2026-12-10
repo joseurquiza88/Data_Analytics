@@ -1,0 +1,34 @@
+nodo_id,nombre,jefe_id,nivel
+1,Dirección general,,Dirección
+2,Gerencia Paraná,1,Gerencia de sucursal
+3,Gerencia Gualeguaychú,1,Gerencia de sucursal
+4,Gerencia Posadas,1,Gerencia de sucursal
+5,Gerencia Oberá,1,Gerencia de sucursal
+6,Gerencia Corrientes,1,Gerencia de sucursal
+7,Gerencia Neuquén,1,Gerencia de sucursal
+8,Gerencia Trelew,1,Gerencia de sucursal
+9,Gerencia San Juan,1,Gerencia de sucursal
+11,Lucas Ibarra,2,Vendedor
+12,Sofía Quiroga,2,Vendedor
+13,Mateo Vera,2,Vendedor
+14,Valentina Giménez,3,Vendedor
+15,Joaquín Navarro,3,Vendedor
+16,Camila Rivero,3,Vendedor
+17,Tomás Sosa,4,Vendedor
+18,Julieta Acuña,4,Vendedor
+19,Nicolás Toledo,4,Vendedor
+20,Agustina Domínguez,5,Vendedor
+21,Facundo Cabrera,5,Vendedor
+22,Micaela Ybarra,5,Vendedor
+23,Ramiro Wagner,6,Vendedor
+24,Carolina Figueroa,6,Vendedor
+25,Federico Luna,6,Vendedor
+26,Daniela Ocampo,7,Vendedor
+27,Santiago Escobar,7,Vendedor
+28,Paula Maldonado,7,Vendedor
+29,Emiliano Juárez,8,Vendedor
+30,Florencia Zárate,8,Vendedor
+31,Gonzalo Benítez,8,Vendedor
+32,Romina Peralta,9,Vendedor
+33,Ezequiel Urquiza,9,Vendedor
+34,Lorena Herrera,9,Vendedor

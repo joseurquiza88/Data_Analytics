@@ -1,0 +1,9 @@
+table _Medidas
+
+	/// Ventas netas: importe con el descuento aplicado, sumado línea por línea. Cifra de control 2025: ver cifras_de_control.md
+	measure 'Ventas netas' = SUMX(ventas, ventas[cantidad] * ventas[precio_unitario] * (1 - ventas[descuento_pct] / 100))
+		formatString: "$ #,0"
+
+	/// Cumplimiento de la meta: ventas netas dividido la suma de metas. Se muestra como porcentaje.
+	measure 'Cumplimiento %' = DIVIDE([Ventas netas], SUM(metas[meta_ventas]))
+		formatString: 0.0%

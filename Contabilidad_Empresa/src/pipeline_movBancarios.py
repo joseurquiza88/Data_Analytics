@@ -72,5 +72,3 @@ def pipeline_movBancarios():
     print("=" * 60)
 
 
-# ------------------------------------------------------------------------------------------
-# FACTURA EMITIDAS Y RECIBIDAS

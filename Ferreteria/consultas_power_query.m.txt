@@ -1,0 +1,14 @@
+// Consultas de Power Query de la limpieza de los módulos 4 y 5, para comparar con tu Editor avanzado.
+// Se recomienda construirla con los botones y comparar con este script en el Editor avanzado.
+let
+    Ruta = "C:\datos-tornillo-dorado\crudos\ventas_2025_parana.csv",
+    Origen = Csv.Document(File.Contents(Ruta), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+    Fechas = Table.TransformColumnTypes(Encabezados, {{"fecha_pedido", type date}, {"fecha_entrega", type date}}, "es-AR"),
+    Recortar = Table.TransformColumns(Fechas, {{"sucursal", Text.Trim, type text}}),
+    Capitalizar = Table.TransformColumns(Recortar, {{"sucursal", Text.Proper, type text}}),
+    SinPorcentaje = Table.ReplaceValue(Capitalizar, "%", "", Replacer.ReplaceText, {"descuento_pct"}),
+    Numeros = Table.TransformColumnTypes(SinPorcentaje, {{"linea_id", Int64.Type}, {"pedido_id", Int64.Type}, {"vendedor_id", Int64.Type}, {"producto_id", Int64.Type}, {"cantidad", Int64.Type}, {"precio_unitario", Int64.Type}, {"descuento_pct", Int64.Type}}),
+    SinDuplicados = Table.Distinct(Numeros)
+in
+    SinDuplicados

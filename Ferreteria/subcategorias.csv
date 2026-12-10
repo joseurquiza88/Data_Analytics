@@ -1,0 +1,18 @@
+subcategoria_id,subcategoria,categoria_id
+1,Corte y golpe,1
+2,Ajuste,1
+3,Medición,1
+4,Perforación y corte,2
+5,Lijado y ajuste,2
+6,Pinturas de pared,3
+7,Accesorios de pintura,3
+8,Protección,3
+9,Agua,4
+10,Desagüe,4
+11,Cables,5
+12,Iluminación y accesorios,5
+13,Tornillería,6
+14,Adhesivos y clavos,6
+15,Riego,7
+16,Cuidado de plantas,7
+17,Equipos de jardín,7

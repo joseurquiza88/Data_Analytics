@@ -1,0 +1,45 @@
+producto_id,producto,subcategoria_id,subcategoria,categoria_id,categoria,costo,precio_lista,proveedor_id
+1,Martillo carpintero 500 g,1,Corte y golpe,1,Herramientas manuales,5200,8420,1
+2,Serrucho 20 pulgadas,1,Corte y golpe,1,Herramientas manuales,6100,9880,1
+3,Destornillador Phillips N°2,2,Ajuste,1,Herramientas manuales,1800,2920,1
+4,Destornillador plano 6 mm,2,Ajuste,1,Herramientas manuales,1700,2750,1
+5,Pinza universal 8 pulgadas,2,Ajuste,1,Herramientas manuales,4300,6970,1
+6,Llave ajustable 10 pulgadas,2,Ajuste,1,Herramientas manuales,5600,9070,1
+7,Cinta métrica 5 m,3,Medición,1,Herramientas manuales,2400,3890,1
+8,Nivel de burbuja 40 cm,3,Medición,1,Herramientas manuales,3900,6320,1
+9,Taladro percutor 650 W,4,Perforación y corte,2,Herramientas eléctricas,58000,80040,2
+10,Amoladora angular 115 mm,4,Perforación y corte,2,Herramientas eléctricas,49000,67620,2
+11,Sierra circular 7 1/4 pulgadas,4,Perforación y corte,2,Herramientas eléctricas,76000,104880,2
+12,Caladora 500 W,4,Perforación y corte,2,Herramientas eléctricas,42000,57960,2
+13,Lijadora orbital,5,Lijado y ajuste,2,Herramientas eléctricas,39000,53820,2
+14,Atornillador a batería 12 V,5,Lijado y ajuste,2,Herramientas eléctricas,51000,70380,2
+15,Látex interior blanco 20 L,6,Pinturas de pared,3,Pinturas,41000,59450,3
+16,Látex exterior 10 L,6,Pinturas de pared,3,Pinturas,29000,42050,3
+17,Esmalte sintético 4 L,6,Pinturas de pared,3,Pinturas,17500,25380,3
+18,Rodillo de lana 22 cm,7,Accesorios de pintura,3,Pinturas,3200,4640,3
+19,Pincel de cerda 2 pulgadas,7,Accesorios de pintura,3,Pinturas,1500,2180,3
+20,Cinta de enmascarar 48 mm,7,Accesorios de pintura,3,Pinturas,1300,1880,3
+21,Impermeabilizante para techos 10 kg,8,Protección,3,Pinturas,36000,52200,3
+22,Canilla de cocina,9,Agua,4,Plomería,12500,19380,4
+23,Flexible de agua 40 cm,9,Agua,4,Plomería,2100,3260,4
+24,Llave de paso 1/2 pulgada,9,Agua,4,Plomería,4800,7440,4
+25,Cinta de teflón,9,Agua,4,Plomería,500,780,4
+26,Caño PVC 110 mm x 4 m,10,Desagüe,4,Plomería,14500,22480,4
+27,Sifón doble,10,Desagüe,4,Plomería,6700,10380,4
+28,"Cable unipolar 2,5 mm x 100 m",11,Cables,5,Electricidad,47000,74260,5
+29,Prolongador 5 m,11,Cables,5,Electricidad,8200,12960,5
+30,Tomacorriente doble,12,Iluminación y accesorios,5,Electricidad,3100,4900,5
+31,Lámpara LED 9 W,12,Iluminación y accesorios,5,Electricidad,1900,3000,5
+32,Interruptor térmico 2x20 A,12,Iluminación y accesorios,5,Electricidad,9800,15480,5
+33,Cinta aisladora,12,Iluminación y accesorios,5,Electricidad,700,1110,5
+34,Tornillo autoperforante x100,13,Tornillería,6,Fijaciones,3600,6300,6
+35,Tarugo de nylon 8 mm x100,13,Tornillería,6,Fijaciones,2300,4020,6
+36,Bulón con tuerca 8 mm,13,Tornillería,6,Fijaciones,450,790,6
+37,Clavos 2 pulgadas 1 kg,14,Adhesivos y clavos,6,Fijaciones,2600,4550,6
+38,Adhesivo epoxi 25 g,14,Adhesivos y clavos,6,Fijaciones,2900,5080,6
+39,Manguera 25 m,15,Riego,7,Jardín,15500,23560,7
+40,Regador oscilante,15,Riego,7,Jardín,7400,11250,7
+41,Pulverizador 5 L,15,Riego,7,Jardín,9100,13830,7
+42,Tijera de podar,16,Cuidado de plantas,7,Jardín,7900,12010,7
+43,Sustrato universal 50 L,16,Cuidado de plantas,7,Jardín,6400,9730,7
+44,Cortadora de césped eléctrica,17,Equipos de jardín,7,Jardín,98000,148960,7
