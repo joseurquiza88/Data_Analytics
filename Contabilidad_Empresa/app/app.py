@@ -30,7 +30,7 @@ from src.conexion import engine
 # Congfiguracion general
 
 st.set_page_config(
-    page_title="Isla Ecológica | Gestión Financiera",
+    page_title="Empresa | Gestión Financiera",
     page_icon="🌿",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -308,7 +308,7 @@ with col_header:
     st.markdown(
         """
         <div class="header-container">
-            <h1 style="margin-bottom:0;">Isla Ecológica</h1>
+            <h1 style="margin-bottom:0;">Empresa</h1>
             <div class="header-subtitle">
                 Gestión financiera | Análisis de movimientos bancarios
             </div>
