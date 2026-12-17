@@ -1,0 +1,99 @@
+tabla,columna,tipo_dato,Descripción
+categorias.csv,categoria_id,int64,Identificador único de cada categoría de productos.
+categorias.csv,categoria_nombre,str,Nombre descriptivo de la categoría comercial.
+categorias.csv,codigo_categoria,str,Código alfanumérico utilizado para identificar o clasificar la categoría.
+clientes.csv,cliente_id,int64,Identificador único de cada cliente registrado.
+clientes.csv,cliente_nombre,str,Nombre y apellido del cliente.
+clientes.csv,email,str,Dirección de correo electrónico del cliente.
+clientes.csv,telefono,float64,Número telefónico de contacto del cliente.
+clientes.csv,ciudad,str,Ciudad de residencia del cliente.
+clientes.csv,provincia,str,Provincia de residencia del cliente.
+clientes.csv,fecha_registro,str,Fecha en la que el cliente se registró en la tienda.
+clientes.csv,segmento,str,Clasificación comercial del cliente según el segmento asignado.
+depositos.csv,deposito_id,int64,Identificador único de cada depósito o centro de almacenamiento.
+depositos.csv,deposito_nombre,str,Nombre asignado al depósito.
+depositos.csv,ciudad,str,Ciudad donde se encuentra ubicado el depósito.
+depositos.csv,provincia,str,Provincia donde se encuentra ubicado el depósito.
+detalle_compras.csv,detalle_compra_id,int64,Identificador único de cada línea de detalle de una compra a proveedores.
+detalle_compras.csv,compra_id,int64,Identificador de la orden de compra a la que pertenece el detalle.
+detalle_compras.csv,producto_id,str,Identificador del producto adquirido al proveedor.
+detalle_compras.csv,cantidad,int64,Cantidad de unidades del producto compradas.
+detalle_compras.csv,costo_unitario_ars,int64,"Costo de adquisición por unidad del producto, expresado en pesos argentinos."
+detalle_compras.csv,total_linea_ars,int64,"Importe total de la línea de compra, calculado a partir de la cantidad y el costo unitario."
+detalle_pedidos.csv,detalle_id,int64,Identificador único de cada línea de producto incluida en un pedido.
+detalle_pedidos.csv,pedido_id,int64,Identificador del pedido al que pertenece la línea de detalle.
+detalle_pedidos.csv,producto_id,str,Identificador del producto vendido.
+detalle_pedidos.csv,cantidad,int64,Cantidad de unidades del producto solicitadas en el pedido.
+detalle_pedidos.csv,precio_unitario_ars,float64,Precio de venta por unidad del producto al momento de realizar el pedido.
+detalle_pedidos.csv,descuento_pct,float64,Porcentaje de descuento aplicado a la línea de producto.
+detalle_pedidos.csv,total_linea_ars,float64,Importe total de la línea de pedido después de aplicar los descuentos.
+devoluciones.csv,devolucion_id,int64,Identificador único de cada solicitud de devolución.
+devoluciones.csv,pedido_id,int64,Identificador del pedido asociado a la devolución.
+devoluciones.csv,fecha_solicitud,str,Fecha en la que el cliente solicita la devolución.
+devoluciones.csv,fecha_procesamiento,str,Fecha en la que la empresa procesa la solicitud de devolución.
+devoluciones.csv,motivo,str,Motivo declarado para solicitar la devolución del producto.
+devoluciones.csv,estado_devolucion,str,Estado en el que se encuentra el proceso de devolución.
+envios.csv,envio_id,int64,Identificador único de cada envío.
+envios.csv,pedido_id,int64,Identificador del pedido asociado al envío.
+envios.csv,transportista_id,int64,Identificador de la empresa responsable del transporte.
+envios.csv,codigo_seguimiento,str,Código utilizado para consultar y rastrear el envío.
+envios.csv,fecha_despacho,str,Fecha en la que el pedido sale del depósito para iniciar su distribución.
+envios.csv,fecha_inicio_transito,str,Fecha en la que el envío comienza su recorrido hacia el destino.
+envios.csv,fecha_entrega_estimada,str,Fecha prevista para la entrega del pedido al cliente.
+envios.csv,fecha_entrega_real,str,Fecha efectiva en la que el pedido fue entregado al cliente.
+envios.csv,estado_envio,str,Estado operativo actual del envío.
+envios.csv,costo_logistico_ars,int64,"Costo asociado al servicio de transporte del pedido, expresado en pesos argentinos."
+eventos_pedido.csv,evento_id,int64,Identificador único de cada evento registrado durante el procesamiento del pedido.
+eventos_pedido.csv,pedido_id,int64,Identificador del pedido al que corresponde el evento.
+eventos_pedido.csv,etapa,str,Nombre de la etapa logística o administrativa alcanzada por el pedido.
+eventos_pedido.csv,fecha_hora_evento,str,Fecha y hora en que se registró la transición a una determinada etapa.
+movimientos_stock.csv,movimiento_id,int64,Identificador único de cada movimiento de inventario.
+movimientos_stock.csv,producto_id,str,Identificador del producto cuyo stock fue modificado.
+movimientos_stock.csv,deposito_id,int64,Identificador del depósito donde se registra el movimiento.
+movimientos_stock.csv,fecha_movimiento,str,Fecha en la que se realizó el movimiento de inventario.
+movimientos_stock.csv,tipo_movimiento,str,"Clasificación del movimiento, por ejemplo, ingreso, venta o ajuste de stock."
+movimientos_stock.csv,cantidad,int64,Cantidad de unidades incorporadas o retiradas del inventario.
+movimientos_stock.csv,referencia,str,Código o identificador que permite relacionar el movimiento con una operación de origen.
+ordenes_compra.csv,compra_id,int64,Identificador único de cada orden de compra realizada a un proveedor.
+ordenes_compra.csv,proveedor_id,int64,Identificador del proveedor al que se realiza la compra.
+ordenes_compra.csv,deposito_id,int64,Identificador del depósito al que se destina la mercadería adquirida.
+ordenes_compra.csv,fecha_orden_compra,str,Fecha en la que se genera la orden de compra.
+ordenes_compra.csv,fecha_recepcion,str,Fecha en la que el depósito recibe la mercadería.
+ordenes_compra.csv,dias_entrega,int64,Cantidad de días transcurridos entre la emisión de la orden y su recepción.
+ordenes_compra.csv,estado_compra,str,Estado de la orden de compra dentro del proceso de abastecimiento.
+ordenes_compra.csv,total_compra_ars,int64,"Importe total de la orden de compra, expresado en pesos argentinos."
+pagos.csv,pago_id,int64,Identificador único de cada transacción de pago.
+pagos.csv,pedido_id,int64,Identificador del pedido al que corresponde el pago.
+pagos.csv,fecha_hora_pago,str,Fecha y hora en que se registra el intento o procesamiento del pago.
+pagos.csv,monto_ars,float64,"Importe de la transacción de pago, expresado en pesos argentinos."
+pagos.csv,metodo_pago,str,Medio utilizado por el cliente para realizar el pago.
+pagos.csv,estado_pago,str,Resultado o estado de la transacción de pago.
+pagos.csv,referencia_pago,str,Código de referencia de la transacción generado por el sistema de pagos.
+pedidos.csv,pedido_id,int64,Identificador único de cada pedido realizado en la tienda.
+pedidos.csv,cliente_id,int64,Identificador del cliente que realizó el pedido.
+pedidos.csv,deposito_id,int64,Identificador del depósito asignado para preparar y despachar el pedido.
+pedidos.csv,fecha_hora_confirmacion,str,Fecha y hora en que el pedido queda confirmado en el sistema.
+pedidos.csv,estado_pedido,str,Estado general del pedido dentro del proceso comercial y logístico.
+pedidos.csv,subtotal_ars,float64,Importe de los productos antes de aplicar descuentos y costos de envío.
+pedidos.csv,descuento_ars,float64,Importe total descontado sobre el subtotal del pedido.
+pedidos.csv,costo_envio_ars,int64,Importe cobrado al cliente por el envío del pedido.
+pedidos.csv,total_ars,float64,"Importe final del pedido, incluyendo descuentos y costo de envío."
+productos.csv,producto_id,str,Identificador único de cada producto comercializado.
+productos.csv,producto_nombre,str,Nombre descriptivo del producto.
+productos.csv,categoria_id,int64,Identificador de la categoría a la que pertenece el producto.
+productos.csv,proveedor_id,int64,Identificador del proveedor asociado al producto.
+productos.csv,precio_lista_ars,int64,"Precio de venta de referencia del producto, expresado en pesos argentinos."
+productos.csv,costo_unitario_ars,int64,"Costo de adquisición unitario del producto, expresado en pesos argentinos."
+productos.csv,peso_kg,float64,Peso del producto expresado en kilogramos.
+productos.csv,fecha_alta,str,Fecha en la que el producto fue incorporado al catálogo comercial.
+productos.csv,activo,bool,Indica si el producto se encuentra habilitado para la venta.
+proveedores.csv,proveedor_id,int64,Identificador único de cada proveedor.
+proveedores.csv,proveedor_nombre,str,Nombre o razón social del proveedor.
+proveedores.csv,ciudad,str,Ciudad donde se encuentra ubicado el proveedor.
+proveedores.csv,plazo_entrega_promedio_dias,int64,Cantidad promedio de días que demora el proveedor en entregar los productos.
+proveedores.csv,activo,bool,Indica si el proveedor se encuentra habilitado para operar con la empresa.
+stock_inicial.csv,producto_id,str,Identificador del producto cuyo inventario inicial se registra.
+stock_inicial.csv,deposito_id,int64,Identificador del depósito al que corresponde el inventario inicial.
+stock_inicial.csv,stock_inicial,int64,Cantidad de unidades disponibles al inicio del período de análisis para ese producto y depósito.
+transportistas.csv,transportista_id,int64,Identificador único de cada empresa de transporte.
+transportistas.csv,transportista_nombre,str,Nombre de la empresa responsable de realizar los envíos.
