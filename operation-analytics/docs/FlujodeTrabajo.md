@@ -12,7 +12,6 @@ Actividades:
 - Detección de valores nulos y registros duplicados.
 - Análisis de valores únicos y distribuciones.
 - Identificación de errores, inconsistencias y valores atípicos.
-- Validación de claves primarias y relaciones entre tablas (claves foráneas).
 - Análisis de consistencia y secuencia temporal de las fechas.
 
 **Herramientas:** Python, Pandas y NumPy.
