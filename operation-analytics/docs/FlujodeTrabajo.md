@@ -14,6 +14,13 @@ Actividades:
 - Identificación de errores, inconsistencias y valores atípicos.
 - Análisis de consistencia y secuencia temporal de las fechas.
 
+Tambien se desarrollan taras de validación entre tablas
+
+- Comprobar que los IDs de las tablas relacionadas tengan correspondencia.
+- Detectar registros sin correspondencia.
+- Revisar relaciones uno a uno y uno a muchos.
+- Validar coherencia entre los datos relacionados.
+
 **Herramientas:** Python, Pandas y NumPy.
 
 ### Etapa 2. Integración y almacenamiento de datos | SQL Server
