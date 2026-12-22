@@ -1,7 +1,7 @@
 
 <img width="1380" height="300" alt="banner_data" src="https://github.com/user-attachments/assets/a49aab92-0171-4c2d-8154-050efeff24ff" />
 
-# Data Analytics projects
+# Data Analytics projects.
 
 Este repositorio reúne distintos proyectos de análisis de datos sobre diversas temáticas, desarrollados con el objetivo de explorar información, identificar patrones, resolver problemas y generar insights que faciliten la toma de decisiones.
 
